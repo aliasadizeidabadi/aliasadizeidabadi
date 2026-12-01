@@ -1,20 +1,28 @@
-<!-- هدر گرافیکی موج‌دار -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Ali%20Asadi%20Zeidabadi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Biophotonics%20%7C%20Biomedical%20Engineering%20%7C%20Machine%20%26%20Deep%20Learning%20%7C%20FPGA&descAlignY=62&descSize=15" width="100%" />
-</div>
+<!-- خط نئونی انیمیشنی بالا -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-<!-- متن تایپینگ متحرک -->
+<!-- هدر اصلی انیمیشنی (نام و عنوان) -->
 <div align="center">
   <a href="https://github.com/aliasadizeidabadi">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=820&lines=Ph.D.+Student+in+Biophotonics+%40+Shahid+Beheshti+University;M.Sc.+%26+B.Sc.+in+Biomedical+Engineering+(Bioelectric);Machine+Learning%2C+Deep+Learning+%26+Medical+Image+Processing;Biomedical+Signal+Processing+%26+Neuroengineering;FPGA+Digital+Design+(Verilog+%7C+VHDL)+%26+PyQt+GUI" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=38&duration=3000&pause=2000&color=0EA5E9&center=true&vCenter=true&width=750&height=65&lines=Ali+Asadi+Zeidabadi" alt="Ali Asadi Zeidabadi" />
   </a>
 </div>
 
+<!-- زیرعنوان تایپینگ متحرک -->
+<div align="center">
+  <a href="https://github.com/aliasadizeidabadi">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=820&lines=Ph.D.+Student+in+Biophotonics+%40+Shahid+Beheshti+University;M.Sc.+%26+B.Sc.+in+Biomedical+Engineering+(Bioelectric);Machine+Learning%2C+Deep+Learning+%26+Medical+Image+Processing;Biomedical+Signal+Processing+%26+Neuroengineering;FPGA+Digital+Design+(Verilog+%7C+VHDL)+%26+PyQt+GUI" alt="Typing SVG" />
+  </a>
+</div>
+
+<!-- شمارنده بازدید و تگ‌های سریع -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=aliasadizeidabadi&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Shahid_Beheshti_University-Biophotonics-004B87?style=for-the-badge" alt="SBU" />
+  <img src="https://img.shields.io/badge/IFIA-Member-1E293B?style=for-the-badge" alt="IFIA" />
 </p>
 
-<!-- خط جداکننده انیمیشنی -->
+<!-- خط نئونی انیمیشنی -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
 ### 👨‍🔬 About Me
@@ -79,7 +87,7 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=aliasadizeidabadi&theme=tokyo-night&hide_border=true&bg_color=0D1117" width="95%" />
 </div>
 
-<!-- خط جداکننده انیمیشنی -->
+<!-- خط نئونی انیمیشنی -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
 ### 📫 Connect with Me
@@ -102,7 +110,6 @@
   </a>
 </div>
 
-<!-- فوتر موج‌دار -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" />
-</div>
+<!-- خط نئونی انیمیشنی پایین -->
+<br />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
