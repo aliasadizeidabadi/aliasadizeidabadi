@@ -71,12 +71,11 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=aliasadizeidabadi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aliasadizeidabadi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img src="https://streak-stats.demolab.com?user=aliasadizeidabadi&theme=tokyonight&hide_border=true&background=0D1117" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=aliasadizeidabadi&theme=tokyonight&hide_border=true&background=0D1117" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aliasadizeidabadi&theme=tokyo-night&hide_border=true&bg_color=0D1117" width="95%" />
 </div>
 
 ---
